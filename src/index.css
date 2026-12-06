@@ -1,0 +1,102 @@
+@import url("https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@300;400;500;600;700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/icon?family=Material+Icons&display=block");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Couleurs reprises du thème d'origine (theme.css) */
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 0 0% 15%;
+    --primary: 204 99% 35%; /* #016cb4 */
+    --primary-foreground: 0 0% 100%;
+    --primary-dark: 204 98% 18%; /* #01365a */
+    --primary-light: 204 99% 45%;
+    --accent: 160 89% 25%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 0 0% 92%;
+    --muted-foreground: 0 0% 40%;
+    --tarif: 189 63% 88%; /* #cdedf3 */
+    --border: 0 0% 90%;
+    --input: 0 0% 85%;
+    --ring: 204 99% 35%;
+    --radius: 0.25rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  h1 {
+    @apply text-primary font-semibold;
+    line-height: 1.333333;
+  }
+
+  h2 {
+    @apply text-primary font-medium text-[1.4rem] md:text-2xl;
+    line-height: 1.333333;
+  }
+
+  h3 {
+    @apply font-medium text-[1.2rem] md:text-xl;
+    line-height: 1.333333;
+  }
+
+  .material-icons {
+    font-family: "Material Icons";
+    font-weight: normal;
+    font-style: normal;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-feature-settings: "liga";
+    font-feature-settings: "liga";
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  /* Texte des pages (équivalent .sc-content d'origine) */
+  .page-content p {
+    @apply my-4;
+  }
+  .page-content h2 {
+    @apply mt-8 mb-6;
+  }
+  .page-content h3 {
+    @apply mt-6 mb-4;
+  }
+  .page-content ul {
+    @apply my-4 list-disc pl-6 space-y-1;
+  }
+  .page-content a:not(.btn) {
+    @apply text-primary underline hover:no-underline font-medium;
+  }
+  .page-content img {
+    @apply w-full h-auto;
+  }
+
+  /* Images en colonnes : coins arrondis alternés comme sur le site d'origine */
+  .two-col > :first-child img {
+    border-radius: 100px 3px 100px 3px;
+  }
+  .two-col > :last-child img {
+    border-radius: 3px 100px 3px 100px;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded px-4 py-2 text-white bg-accent hover:brightness-110 transition no-underline;
+  }
+}

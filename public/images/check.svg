@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30.37" height="25.804" viewBox="0 0 30.37 25.804">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_1285" data-name="Rectangle 1285" width="30.37" height="24.205" fill="#59c3d6"/>
+    </clipPath>
+  </defs>
+  <g id="Groupe_21276" data-name="Groupe 21276" transform="translate(-132.195)">
+    <rect id="Rectangle_1284" data-name="Rectangle 1284" width="18.456" height="18.456" rx="5" transform="translate(135.273 6.598)" fill="none" stroke="#474747" stroke-miterlimit="10" stroke-width="1.5" opacity="0.8"/>
+    <g id="Groupe_21267" data-name="Groupe 21267" transform="translate(132.195)" clip-path="url(#clip-path)">
+      <path id="Tracé_323" data-name="Tracé 323" d="M.246,8.038c.666-3,1.717-2.957,1.717-2.957C7.736,6.857,12.287,16.959,12.287,16.959,19.059,6.413,25.5,2.084,28.384.641s1.776,0,1.776,0-1.691.5-6.624,5.723c-2.553,2.7-2.721,3.4-5.032,6.735-3.5,5.05-6.324,14.961-7.438,9.522a19.657,19.657,0,0,0-6.179-10.7A12.3,12.3,0,0,0,0,9.18Z" transform="translate(0 0.001)" fill="#59c3d6"/>
+    </g>
+  </g>
+</svg>
