@@ -60,6 +60,26 @@ const Footer = () => (
         </nav>
       </div>
     </div>
+    {/* Barre de raccourcis mobile (Plan d'accès / Contact / Téléphone), comme sur le site d'origine */}
+    <div className="lg:hidden h-14" aria-hidden />
+    <nav aria-label="Raccourcis" className="lg:hidden fixed bottom-0 inset-x-0 z-40 grid grid-cols-3 bg-primary text-white text-sm">
+      <a
+        href="https://www.google.com/maps/search/?api=1&query=Avenue%20de%20Mars%2066%2C%201200%20Woluwe-Saint-Lambert"
+        target="_blank"
+        rel="noopener noreferrer nofollow"
+        title="Voir le plan d'accès"
+        className="flex flex-col items-center py-2 text-white no-underline"
+      >
+        <span className="material-icons" aria-hidden>place</span>Plan d'accès
+      </a>
+      <Link to="/contact" title="Aller à la page Contact" className="flex flex-col items-center py-2 text-white no-underline">
+        <span className="material-icons" aria-hidden>contact_page</span>Contact
+      </Link>
+      <a href={site.phoneHref} title={`Téléphoner au ${site.phone}`} className="flex flex-col items-center py-2 text-white no-underline">
+        <span className="material-icons" aria-hidden>phone</span>
+        {site.phone}
+      </a>
+    </nav>
   </footer>
 );
 

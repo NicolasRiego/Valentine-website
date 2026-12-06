@@ -14,7 +14,7 @@ const ContactCta = () => (
     <div className="py-8">
       <span className="material-icons text-4xl" aria-hidden>phone</span>
       <div className="text-xl font-medium mt-2 mb-4">Besoin de nous appeler ?</div>
-      <a href={site.phoneHref} title="Appeler ce numéro" className="text-accent text-lg font-medium no-underline">
+      <a href={site.phoneHref} title="Appeler ce numéro" className="!text-accent text-lg font-medium !no-underline">
         {site.phone}
       </a>
     </div>
