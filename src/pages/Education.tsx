@@ -12,7 +12,7 @@ const Education = () => (
       title="Éducation animaux Woluwe-Saint-Lambert - Éduquer un chien"
       description="Enseignez les bons comportements à vos animaux avec des séances d'éducation à Woluwe-Saint-Lambert. Dr Wyckmans vous accompagne. Tel : +3225801330."
   >
-      <Breadcrumb items={[{ label: "Accueil", to: "/" }, { label: "Conseils vétérinaires", to: "/#" }, { label: "Éducation" }]} />
+      <Breadcrumb items={[{ label: "Accueil", to: "/" }, { label: "Conseils vétérinaires" }, { label: "Éducation" }]} />
       <PageTitle title="Éducation pour animaux à Woluwe-Saint-Lambert," sub="Près d'Ixelles" />
       <p className="intro">Vous avez récemment accueilli un nouvel être de poil dans votre famille, mais n’avez pas toujours idée de ce qu’il lui faut, de comment le mettre à l’aise ? Suite à l’arrivée d’un enfant ou à un déménagement, votre ami ne se sent plus chez lui, et commence à avoir un comportement inhabituel ?</p>
       <p>Il est normal, dans ces situations, de demander de l’aide ; de l’aide comme celle de votre <Link to="/#soins-animaux"><strong>vétérinaire vers Ixelles</strong></Link>, à <strong>Woluwe-Saint-Lambert</strong>. En effet, je vous recevrai, vous et votre ami à quatre pattes, pour des séances de conseils d’<strong>éducation pour animaux</strong>. En effet, vous apprendrez à <strong>comprendre le langage de votre animal</strong>, celui-ci apprendra à être à l’aise dans son nouveau cadre de vie, et je vous guiderai vers un accord.</p>

@@ -34,6 +34,12 @@ Politique de confidentialité, plus une page 404.
 Les anciennes adresses (`/vaccination.php`, `/contact.php`, `/actualites_al.html`, …) redirigent vers les nouvelles,
 pour ne pas casser les liens existants ni le référencement Google.
 
+## Hébergement
+
+Lovable gère tout seul l'hébergement des sites d'une seule page. Pour un autre hébergeur, `public/_redirects`
+(Netlify) et `vercel.json` (Vercel) contiennent les redirections 301 des anciennes adresses et le renvoi de toutes
+les adresses vers l'application. Chez Lovable, les anciennes adresses sont redirigées par l'application elle-même.
+
 ## Points à vérifier avant la mise en ligne
 
 Rien n'a été inventé : les textes, coquilles comprises, sont ceux du site d'origine. Voici ce qui n'a pas pu être

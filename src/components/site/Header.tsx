@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { Link, NavLink } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { Link, NavLink, useLocation } from "react-router-dom";
 import { ChevronDown, Menu, Phone, X } from "lucide-react";
 import Brand from "./Brand";
 import AppointmentButton from "./AppointmentButton";
@@ -12,6 +12,13 @@ const navLinkClass = ({ isActive }: { isActive: boolean }) =>
 const Header = () => {
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
+  const { pathname } = useLocation();
+  useEffect(() => setOpen(false), [pathname]);
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
 
   return (
     <header className="sticky top-0 z-40 bg-background shadow-[0_4px_4px_rgba(0,0,0,0.25)]">
@@ -64,10 +71,10 @@ const Header = () => {
                     {item.children && <ChevronDown className="inline h-3 w-3 ml-1" aria-hidden />}
                   </NavLink>
                 ) : (
-                  <span className="px-2 py-1 text-[15px] cursor-default">
+                  <button type="button" aria-haspopup="true" className="px-2 py-1 text-[15px] cursor-default bg-transparent">
                     {item.label}
                     <ChevronDown className="inline h-3 w-3 ml-1" aria-hidden />
-                  </span>
+                  </button>
                 )}
                 {item.children && (
                   <ul className="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition absolute left-0 top-full z-50 min-w-[240px] bg-white shadow-lg rounded py-2">

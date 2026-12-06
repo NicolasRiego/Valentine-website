@@ -12,7 +12,7 @@ const ConseilsAdoption = () => (
       title="Conseil adopter animal - Préparer l'arrivée chiot Bruxelles"
       description="Obtenez des conseils pour l'adoption d'un animal à Woluwe-Saint-Lambert. Préparez l'arrivée de votre chiot ou chaton. Contactez-nous dès maintenant !"
   >
-      <Breadcrumb items={[{ label: "Accueil", to: "/" }, { label: "Conseils vétérinaires", to: "/#" }, { label: "Conseils avant adoption" }]} />
+      <Breadcrumb items={[{ label: "Accueil", to: "/" }, { label: "Conseils vétérinaires" }, { label: "Conseils avant adoption" }]} />
       <PageTitle title="Conseils avant d’adopter un animal à Woluwe-Saint-Lambert," sub="Près d'Ixelles" />
       <p className="intro">Vous n’avez jamais eu d’animal de compagnie, mais voulez découvrir la magie d’accueillir un petit ami de plume ou de poil chez vous ? Vous allez bientôt adopter le premier chat ou chien de votre vie, même si vous avez déjà eu d’autres animaux ? Vous allez emménager avec un partenaire qui a un animal ?</p>
       <p>N’hésitez pas à me contacter : je vous recevrai et partagerai avec vous mes <strong>conseils avant d’adopter un animal</strong> à <strong>Woluwe-Saint-Lambert</strong>. Si vous prévoyez de recueillir chez vous un animal, quel qu’il soit – chat ou chien, bien sûr, je vous aiderai à tout mettre en place pour lui. Mes conseils porteront à la fois sur le langage corporel, les besoins spécifiques et autres des animaux que sur vos obligations légales en tant que son propriétaire.</p>

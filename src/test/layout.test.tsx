@@ -47,3 +47,13 @@ describe("Layout", () => {
     expect(within(footer).getAllByRole("link", { name: /\+32 25 80 13 30/ })[0]).toHaveAttribute("href", "tel:+3225801330");
   });
 });
+
+describe("Menu des prestations au clavier", () => {
+  it("l'entrée « Conseils vétérinaires » peut recevoir le focus pour ouvrir son sous-menu", () => {
+    renderLayout();
+    const nav = screen.getByRole("navigation", { name: "Menu des prestations" });
+    const trigger = within(nav).getByRole("button", { name: /Conseils vétérinaires/ });
+    trigger.focus();
+    expect(trigger).toHaveFocus();
+  });
+});
