@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="224" viewBox="0 0 1280 224">
+  <defs>
+    <linearGradient id="linear-gradient" x1="1" y1="0.185" x2="0" y2="0.163" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#8ad1f5"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.5" y1="0" x2="0.5" y2="1" xlink:href="#linear-gradient"/>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_1307" data-name="Rectangle 1307" width="1280" height="224" transform="translate(0 3026)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path id="Tracé_719" data-name="Tracé 719" d="M736.457,209.74c-181.6,63.036-382.868,126.07-708.462,89V456.133c290.263,63.62,510.841-44.127,722.066-151.874C930.337,212.3,1103.8,120.34,1307.966,134.918V118.056a947.314,947.314,0,0,0-124.006-8.361c-171.663,0-303.39,50.022-447.5,100.045" transform="translate(-27.995 -109.695)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-3" x1="-0.028" y1="1.257" x2="-0.027" y2="1.257" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.001" stop-color="#fff"/>
+      <stop offset="0.999" stop-color="#8ad1f5"/>
+      <stop offset="1" stop-color="#8ad1f5"/>
+    </linearGradient>
+    <clipPath id="clip-path-3">
+      <path id="Tracé_720" data-name="Tracé 720" d="M794.117,110.208C597.995,146.272,374.925,182.337,57.353,82.43v64.811c301.532,102.83,509.838,48.645,698.419-5.537,189.01-54.306,358.2-108.613,581.581-4.838V123.721c-89.292-37.474-171.614-50.66-252.435-50.663-95.947,0-189.788,18.573-290.8,37.15" transform="translate(-57.353 -73.058)" fill="url(#linear-gradient)"/>
+    </clipPath>
+    <clipPath id="clip-path-4">
+      <path id="Tracé_721" data-name="Tracé 721" d="M782.241,172.194C583.55,275.456,362.288,378.719,57.353,303.576V449.8c658.563-51.224,814.992-497.168,1280-405.884V30.2a437.443,437.443,0,0,0-113.908-15.125c-151.952-.008-290.032,78.557-441.2,157.121" transform="translate(-57.353 -15.073)" fill="url(#linear-gradient-2)"/>
+    </clipPath>
+    <clipPath id="clip-path-5">
+      <rect id="Rectangle_1306" data-name="Rectangle 1306" width="1280" height="638.726" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Groupe_de_masques_3" data-name="Groupe de masques 3" transform="translate(0 -3026)" clip-path="url(#clip-path)">
+    <g id="Groupe_21334" data-name="Groupe 21334" transform="translate(0 3026)">
+      <g id="Groupe_21327" data-name="Groupe 21327" transform="translate(0 137.383)">
+        <g id="Groupe_21326" data-name="Groupe 21326" clip-path="url(#clip-path-2)">
+          <rect id="Rectangle_1303" data-name="Rectangle 1303" width="1279.971" height="410.059" transform="translate(0 -0.001)" fill="url(#linear-gradient-3)"/>
+        </g>
+      </g>
+      <g id="Groupe_21329" data-name="Groupe 21329" transform="translate(0 91.498)">
+        <g id="Groupe_21328" data-name="Groupe 21328" clip-path="url(#clip-path-3)">
+          <rect id="Rectangle_1304" data-name="Rectangle 1304" width="1280" height="216.98" transform="translate(0 -39.967)" fill="url(#linear-gradient)"/>
+        </g>
+      </g>
+      <g id="Groupe_21331" data-name="Groupe 21331" transform="translate(0 18.877)">
+        <g id="Groupe_21330" data-name="Groupe 21330" clip-path="url(#clip-path-4)">
+          <path id="Tracé_726" data-name="Tracé 726" d="M0,0H1280V497.168H0Z" transform="translate(0 -62.439)" fill="url(#linear-gradient-2)"/>
+        </g>
+      </g>
+      <g id="Groupe_21333" data-name="Groupe 21333">
+        <g id="Groupe_21332" data-name="Groupe 21332" clip-path="url(#clip-path-5)">
+          <path id="Tracé_722" data-name="Tracé 722" d="M17.475,508.754l-.223-1.8c252.68-31.208,423.1-143.3,587.908-251.7C699.318,193.324,796.68,129.286,906.8,83a926.748,926.748,0,0,1,178.263-55.164c68.053-13.7,137.455-19.8,212.193-18.671l-.028,1.82c-74.6-1.145-143.881,4.965-211.806,18.635A924.934,924.934,0,0,0,907.5,84.673C797.54,130.9,700.249,194.888,606.161,256.773,441.177,365.286,270.577,477.494,17.475,508.754" transform="translate(-17.252 -1.415)" fill="#8ad1f5"/>
+          <path id="Tracé_723" data-name="Tracé 723" d="M34.382,645.451c-11.313,0-22.738-.266-34.382-.812l.084-1.792c306.488,14.365,495.8-165.024,678.885-338.509,89.061-84.388,173.18-164.1,269.322-221.79,51.672-31.007,101.905-52.633,153.572-66.12C1159.68,1.338,1217.948-3.292,1280,2.273l-.161,1.787C1218-1.491,1159.931,3.127,1102.315,18.165c-51.5,13.442-101.579,35-153.1,65.921C853.24,141.678,769.19,221.32,680.2,305.639,503.791,472.8,321.551,645.451,34.382,645.451" transform="translate(0 23.275)" fill="#8ad1f5"/>
+          <path id="Tracé_724" data-name="Tracé 724" d="M136.464,454.82a661.775,661.775,0,0,1-98.874-7.661l.267-1.776c246.634,37.148,406.5-67.324,575.744-177.927C790.4,151.915,973.226,32.436,1270.512,65.971l-.2,1.785c-296.651-33.467-479.191,85.836-655.727,201.2C528.965,324.91,448.094,377.759,355.8,413.226c-49.587,19.055-97.791,31.242-147.36,37.256a596.007,596.007,0,0,1-71.974,4.339" transform="translate(9.488 10.743)" fill="#8ad1f5"/>
+          <path id="Tracé_725" data-name="Tracé 725" d="M234.343,478.632c-49.324,0-102.275-2.22-159.727-7.111l.163-1.908c323.966,27.583,505.005-29.951,696.668-90.866,159.285-50.624,323.993-102.972,583.108-111.27l.061,1.913c-258.847,8.291-423.428,60.6-582.589,111.183-157.868,50.174-308.541,98.059-537.684,98.059" transform="translate(-74.616 67.513)" fill="#8ad1f5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

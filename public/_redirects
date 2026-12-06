@@ -1,0 +1,23 @@
+# Netlify : redirections 301 des anciennes adresses, puis toutes les autres vers l'application
+/index.html                          /                              301
+/cliniques-veterinaires.php          /cliniques-veterinaires        301
+/actualites_al.html                  /actualites                    301
+/contact.php                         /contact                       301
+/politique-de-confidentialite.php    /politique-de-confidentialite  301
+/soins-veterinaires.php              /soins-veterinaires            301
+/vaccination.php                     /vaccination                   301
+/analyses-veterinaires.php           /analyses-veterinaires         301
+/chirurgie-veterinaire.php           /chirurgie-veterinaire         301
+/sterilisation-castration.php        /sterilisation-castration      301
+/soins-dentaires.php                 /soins-dentaires               301
+/hospitalisation.php                 /hospitalisation               301
+/euthanasie.php                      /euthanasie                    301
+/conseils-adoption.php               /conseils-adoption             301
+/education.php                       /education                     301
+/produits-veterinaires.php           /produits-veterinaires         301
+/devis.php                           /devis                         301
+/plan-site.php                       /plan-du-site                  301
+/ressources/ajax/mentions_legales_box.php  /mentions-legales        301
+/mon-chat-de-12-ans-maigrit-alors-qu---il-mange-beaucoup--que-dois-je-faire---_ad25.html  /actualites/mon-chat-de-12-ans-maigrit  301
+/bienvenue-sur-le-nouveau-site-de-valentine-wyckmans--veterinaire-a-ixelles-et-wolume-saint-lambert_ad2.html  /actualites/bienvenue-sur-le-nouveau-site  301
+/*                                   /index.html                    200

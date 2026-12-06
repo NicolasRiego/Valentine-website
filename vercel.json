@@ -1,0 +1,115 @@
+{
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cliniques-veterinaires.php",
+      "destination": "/cliniques-veterinaires",
+      "permanent": true
+    },
+    {
+      "source": "/actualites_al.html",
+      "destination": "/actualites",
+      "permanent": true
+    },
+    {
+      "source": "/contact.php",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/politique-de-confidentialite.php",
+      "destination": "/politique-de-confidentialite",
+      "permanent": true
+    },
+    {
+      "source": "/soins-veterinaires.php",
+      "destination": "/soins-veterinaires",
+      "permanent": true
+    },
+    {
+      "source": "/vaccination.php",
+      "destination": "/vaccination",
+      "permanent": true
+    },
+    {
+      "source": "/analyses-veterinaires.php",
+      "destination": "/analyses-veterinaires",
+      "permanent": true
+    },
+    {
+      "source": "/chirurgie-veterinaire.php",
+      "destination": "/chirurgie-veterinaire",
+      "permanent": true
+    },
+    {
+      "source": "/sterilisation-castration.php",
+      "destination": "/sterilisation-castration",
+      "permanent": true
+    },
+    {
+      "source": "/soins-dentaires.php",
+      "destination": "/soins-dentaires",
+      "permanent": true
+    },
+    {
+      "source": "/hospitalisation.php",
+      "destination": "/hospitalisation",
+      "permanent": true
+    },
+    {
+      "source": "/euthanasie.php",
+      "destination": "/euthanasie",
+      "permanent": true
+    },
+    {
+      "source": "/conseils-adoption.php",
+      "destination": "/conseils-adoption",
+      "permanent": true
+    },
+    {
+      "source": "/education.php",
+      "destination": "/education",
+      "permanent": true
+    },
+    {
+      "source": "/produits-veterinaires.php",
+      "destination": "/produits-veterinaires",
+      "permanent": true
+    },
+    {
+      "source": "/devis.php",
+      "destination": "/devis",
+      "permanent": true
+    },
+    {
+      "source": "/plan-site.php",
+      "destination": "/plan-du-site",
+      "permanent": true
+    },
+    {
+      "source": "/ressources/ajax/mentions_legales_box.php",
+      "destination": "/mentions-legales",
+      "permanent": true
+    },
+    {
+      "source": "/mon-chat-de-12-ans-maigrit-alors-qu---il-mange-beaucoup--que-dois-je-faire---_ad25.html",
+      "destination": "/actualites/mon-chat-de-12-ans-maigrit",
+      "permanent": true
+    },
+    {
+      "source": "/bienvenue-sur-le-nouveau-site-de-valentine-wyckmans--veterinaire-a-ixelles-et-wolume-saint-lambert_ad2.html",
+      "destination": "/actualites/bienvenue-sur-le-nouveau-site",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
